@@ -19,7 +19,7 @@ With these step, you can open `*.avs` script via MPC-HC, is good method to previ
 
 ## Scripting
 ### Image Sequence
-You can convert images into video via AviSynth.
+You can convert images into video via AviSynth. *Require IFME 4.9.6+*
 
 #### Supported Format
 (e)bmp, dds, ebmp, jpg/jpe/jpeg, pal, pcx, png, pbm/pgm/ppm, raw, sgi/bw/rgb/rgba, tga, tif/tiff.
@@ -41,7 +41,10 @@ ImageSource("X:\img\img_sequence_%06d.tiff", 0, 124, 25)
                                            
 ```
 
-Try open it with MPC-HC, if you see video display wrongly, you can add this properties `FlipVertical()` and/or `FlipHorizontal()`, for example:
+Try open it with MPC-HC, if you see video display wrongly,
+
+you can add this properties `FlipVertical()` and/or `FlipHorizontal()`, for example:
+
 ```
 ImageSource("F:\img\img_sequence_%06d.tiff", 0, 124, 25).FlipVertical()
 ```
