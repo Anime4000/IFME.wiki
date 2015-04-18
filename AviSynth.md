@@ -22,7 +22,7 @@ With these step, you can open `*.avs` script via MPC-HC, is good method to previ
 You can convert images into video via AviSynth. *Require IFME 4.9.6+*
 
 #### Supported Format
-(e)bmp, dds, ebmp, jpg/jpe/jpeg, pal, pcx, png, pbm/pgm/ppm, raw, sgi/bw/rgb/rgba, tga, tif/tiff.
+(e)bmp, dds, jpg/jpe/jpeg, pal, pcx, png, pbm/pgm/ppm, raw, sgi/bw/rgb/rgba, tga, tif/tiff.
 
 #### Step
 *for example purpose, image file name:* `img_sequence_000000.tiff` until `img_sequence_000124.tiff`
