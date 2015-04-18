@@ -40,16 +40,16 @@ ImageSource("X:\img\img_sequence_%06d.tiff", 0, 124, 25)
                                              |>first frame
                                            
 ```
-
-Try open it with MPC-HC, if you see video display wrongly,
-
-you can add this properties `FlipVertical()` and/or `FlipHorizontal()`, for example:
-
-```
-ImageSource("F:\img\img_sequence_%06d.tiff", 0, 124, 25).FlipVertical()
-```
-
 #### Take note:
 `X:\img\` Location of images is stored, **must write full path!**
 
 `%06d` A placeholder of number increment. if you have 0 ~ 999, write `%d`. If you have 0000 ~ 9999 write `%04d`
+
+#### Preview
+Try open it with MPC-HC, if you see video display correctly.
+
+To flip add `FlipVertical()` and/or `FlipHorizontal()`, for example:
+
+```
+ImageSource("F:\img\img_sequence_%06d.tiff", 0, 124, 25).FlipVertical()
+```
