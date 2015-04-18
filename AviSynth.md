@@ -29,7 +29,7 @@ You can convert images into video via AviSynth. *Require IFME 4.9.6+*
 
 1. First create a empty file, simply open [Notepad++](http://notepad-plus-plus.org/download/) for best editing.
 2. Identify your images, make sure it's properly number and know last image.
-3. Write and Save:
+3. Write and Save *myscript.avs*:
 ```
 ImageSource("X:\img\img_sequence_%06d.tiff", 0, 124, 25)
              ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑   ↑  ↑↑↑  ↑↑
