@@ -19,9 +19,13 @@ With these step, you can open `*.avs` script via MPC-HC, is good method to previ
 
 ## Scripting
 ### Image Sequence
-You can convert images into video via AviSynth, here is how to do it:
+You can convert images into video via AviSynth.
 
-*for example purpose, image file name:* `img_sequence_000000.tiff`
+#### Supported Format
+(e)bmp, dds, ebmp, jpg/jpe/jpeg, pal, pcx, png, pbm/pgm/ppm, raw, sgi/bw/rgb/rgba, tga, tif/tiff.
+
+#### Step
+*for example purpose, image file name:* `img_sequence_000000.tiff` until `img_sequence_000124.tiff`
 
 1. First create a empty file, simply open [Notepad++](http://notepad-plus-plus.org/download/) for best editing.
 2. Identify your images, make sure it's properly number and know last image.
