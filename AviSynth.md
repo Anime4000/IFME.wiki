@@ -4,7 +4,7 @@ Starting from version 4.9.5, IFME support to render AviSynth Scripts.
 ## What is AviSynth?
 Here very simple explanation.
 
-AviSynth is a Front-End video that contain script which to process video such as De-interlaced, Crop, High Frame Rate and etc.., you can preview avs script by opening via MPC-HC
+AviSynth is a Front-End video script which contain De-interlaced, Crop, High Frame Rate and etc.., you can preview `*.avs` script by opening via MPC-HC.
 
 There are have two type of AviSynth, Single Thread (ST) and Multi Thread (MT), most AviSynth plugins using MT.
 
