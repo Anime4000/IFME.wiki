@@ -1,23 +1,48 @@
 #AviSynth
-Starting from version 4.9.5, IFME support to render AviSynth Scripts.
+Starting from version 4.9.5, IFME support to render AviSynth Scripts. Version 5 and above support AviSynth natively!
 
 ## What is AviSynth?
-Here very simple explanation.
+AviSynth is a powerful tool for video post-production. It provides ways of editing and processing videos. AviSynth works as a frameserver, providing instant editing without the need for temporary files.
 
-AviSynth is a Front-End video script which contain De-interlaced, Crop, High Frame Rate and etc.., you can preview `*.avs` script by opening via MPC-HC.
-
-There are have two type of AviSynth, Single Thread (ST) and Multi Thread (MT), most AviSynth plugins using MT.
+AviSynth itself does not provide a graphical user interface (GUI), but instead relies on a script system that allows advanced non-linear editing. While this may at first seem tedious and unintuitive, it is remarkably powerful and is a very good way to manage projects in a precise, consistent, and reproducible manner. Because text-based scripts are human readable, projects are inherently self-documenting. The scripting language is simple yet powerful, and complex filters can be created from basic operations to develop a sophisticated palette of useful and unique effects.
 
 ## Install
+There are have two type of AviSynth, Single Thread (ST) and Multi Thread (MT), most AviSynth plugins using MT.
+
 * Download latest [AviSynth 2.6+](http://avisynth.nl/index.php/Main_Page#Official_builds) and then install.
 * Download latest [AviSynth 2.6+ MT](http://forum.doom9.org/showthread.php?t=148782)
-* Extract and replace `avisynth.dll` at `SysWOW64` or `system32`
-* Download latest [K-Lite Codec Pack Mega](http://codecguide.com/download_k-lite_codec_pack_mega.htm)
-* Install [K-Lite Codec Pack Mega](http://codecguide.com/download_k-lite_codec_pack_mega.htm), make sure select advance setup and select **Option 9: Lots of Stuff**
+* Extract and replace `avisynth.dll` at `system32`
 
-With these step, you can open `*.avs` script via MPC-HC, is good method to preview before start encoding.
+### Verify Installation
+With IFME 5, you can check your AviSynth installation :+1:
+![](http://i.imgur.com/ZCx49ah.png)
 
 ## Scripting
+Editing AviSynth script can be pain without preview, code completion and error finder, just like Visual Studio IDE, there software do just that!
+
+[Download](https://github.com/AvsPmod/AvsPmod/releases/latest) and Install AvsPmod, this allow you to edit script very easy, error checking plus can be view video while editing :+1:
+
+Take note that when do scripting, please don't apply **MeGUI** place holder like `<input>`. AvsPmod and IFME wont recognized these code.
+
+### Source Filters
+AviSynth relaying source filter that able to play video files, by default AviSynth ship `DirectShowSource`, sometime this didn't give best result, you might change source filters like [`FFVideoSource`](http://avisynth.nl/index.php/FFmpegSource) or [`DSS2`](http://forum.doom9.org/showpost.php?p=1699301&postcount=33)
+
+Take a look at [this](http://avisynth.nl/index.php/External_filters#Source_Filters) you will find a lot that can use :trollface:
+
+### Example
+Downscale 720p to 480p with YUV444
+```
+animu=DirectShowSource("d:\animu.mp4")
+ConvertToYV24(animu)
+Spline64Resize(animu, 852, 480, src_left=0, src_top=0, src_width=0, src_height=0)
+```
+Can be express just one line:
+```
+DirectShowSource("d:\animu.mp4").ConvertToYV24().Spline64Resize(852, 480)
+```
+Edit with AvsPmod
+![](http://i.imgur.com/VZpGxe7.png)
+
 ### Image Sequence
 You can convert images into video via AviSynth. *Require IFME 4.9.6+*
 
