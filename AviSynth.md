@@ -52,24 +52,15 @@ You can convert images into video via AviSynth. *Require IFME 4.9.6+*
 #### Step
 *for example purpose, image file name:* `img_sequence_000000.tiff` until `img_sequence_000124.tiff`
 
-1. First create a empty file, simply open [Notepad++](http://notepad-plus-plus.org/download/) for best editing.
+1. First create a empty file, simply open AvsPmod for best editing.
 2. Identify your images, make sure it's properly number and know last image.
-3. Write and Save *myscript.avs*:
+```
+ImageSource("x:\img\img_sequence_%06d.tiff", start frame, end frame, fps)
+```
+##### Example:
 ```
 ImageSource("X:\img\img_sequence_%06d.tiff", 0, 124, 25)
-             ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑   ↑  ↑↑↑  ↑↑
-             Location                        |  |||  ||>fps
-                                             |  |||
-                                             |  |||>last frame
-                                             |
-                                             |>first frame
-                                           
 ```
-#### Take note:
-`X:\img\` Location of images is stored, **must write full path!**
-
-`%06d` A placeholder of number increment. if you have 0 ~ 999, write `%d`. If you have 0000 ~ 9999 write `%04d`
-
 #### Preview
 Try open it with MPC-HC, if you see video display correctly.
 
@@ -78,3 +69,15 @@ To flip add `FlipVertical()` and/or `FlipHorizontal()`, for example:
 ```
 ImageSource("F:\img\img_sequence_%06d.tiff", 0, 124, 25).FlipVertical()
 ```
+
+#### Take note:
+`X:\img\` Location of images is stored, **must write full path!**
+
+`%06d` A placeholder of number increment. Syntax are:
+
+* 0 ~ 999999 `%d`
+* 00 ~ 99 `%02d`
+* 000 ~ 999 `%03d` 
+* 0000 ~ 9999 `%04d`
+* 00000 ~ 99999 `%05d`
+* 000000 ~ 999999 `%06d`
