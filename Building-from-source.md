@@ -3,6 +3,10 @@ This allow you get up to date version of IFME, I will commit every bug fix :+1:
 
 IFME can be build and compile under Microsoft Windows and Linux, for Linux I will be using Ubuntu/Linux Mint *(Debian based linux)*
 
+## In this chapter
+* [Build under Windows](https://github.com/Anime4000/IFME/wiki/Building-from-source#windows)
+* [Build under Linux](https://github.com/Anime4000/IFME/wiki/Building-from-source#linux)
+
 ## Windows
 ### Getting Ready
 You need install these to compile IFME from source code:
@@ -33,7 +37,7 @@ This allow `configure.cmd` and `Makefile.cmd` working. If you using Windows 64bi
 This will produce a installer `ifme-version-x86x64_windows.exe`, run it and begin install! If you plan to portable mode, simply checked **Portable Mode**
 
 ### IFME
-Installer `ifme-5.1.0.0-x86x64_windows.exe` will install with appropriate bit-ness of your Machine, for example, 32bit Windows, installer will install 32bit stuff, same with 64bit Windows.
+Installer `ifme-version-x86x64_windows.exe` will install with appropriate bit-ness of your Machine, for example, 32bit Windows, installer will install 32bit stuff, same with 64bit Windows.
 
 Easy right :)
 
