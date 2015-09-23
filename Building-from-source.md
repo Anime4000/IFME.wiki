@@ -36,7 +36,7 @@ This allow `configure.cmd` and `Makefile.cmd` working. If you using Windows 64bi
 
 This will produce a installer `ifme-version-x86x64_windows.exe`, run it and begin install! If you plan to portable mode, simply checked **Portable Mode**
 
-### IFME
+### Finish
 Installer `ifme-version-x86x64_windows.exe` will install with appropriate bit-ness of your Machine, for example, 32bit Windows, installer will install 32bit stuff, same with 64bit Windows.
 
 Easy right :)
@@ -75,9 +75,10 @@ Allow you download IFME and other source code
 
 This will produce `ifme5-x64_linux.tar.xz` extract it what ever you like.
 
-### IFME
+### Finish
 `ifme5-x64_linux.tar.xz` will produce:
 * `ifme` *launch file*
 * `ifme-bin` *main program, do not execute this!*
 * `ifme-xterm` *open IFME with xterm Terminal Emulator*
 * `ifme-gnome` *open IFME with gnome Terminal Emulator*
+
