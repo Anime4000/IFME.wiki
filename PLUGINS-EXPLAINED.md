@@ -28,7 +28,7 @@ This name will appear on audio codec list. Example: MY ENCODER X<br>
 **dev = "NAME OF DEVELOPER, COPYRIGHT HOLDER"**<br>
 You should write developer's name here. This is not where you put your own name.<br>
 **ver = "number"**<br>
-This is version number of your plugin. Example: 2.0.3<br>
+This is version number for binary used as plugin. Example: 2.0.3<br>
 **web = "URL"**<br>
 web address for developer's site. Again, developer's.
 
