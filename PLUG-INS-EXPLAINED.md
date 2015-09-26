@@ -28,14 +28,14 @@ There are different sections and tags. Sections are enclosed in  [square bracket
 
 currently only value is audio. tells which type of plugin
 
-**support = mkv or mp4**
+**support = "mkv" or "mp4"**
 
-mkv or mp4. Required for container compatibility. Use mkv if your format is not supported by MP4.
+Required for container compatibility. Use mkv if your format is not supported by MP4 container.
 
 
 **[profile]**
 
-**arch = 32 or 64**
+**arch = "32" or "64"**
 
 Defines if it is 32-bit or 64-bit plugin. 64-bit plugins won't be loaded on 32-bit systems.
 
@@ -154,3 +154,5 @@ _oggcoder-abr.ini
 
 
 Also use different name for each one under profile section or they would look alike under encoder list, which would be confusing.
+
+Providers who wish to host plugins on their own server should provide direct link for IFME to fetch files.
