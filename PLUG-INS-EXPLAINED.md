@@ -1,8 +1,8 @@
-**INTRODUCTION**
+* **INTRODUCTION**
 
 At the moment only audio plug-ins are supported. You can use third party audio encoders with IFME. Although We are eager to ship various encoders along with it, some are restricted by licenses or simply won't work on all kinds of hardware. So we would like to encourage you to make your own. Keep in mind that it must support command line interface.
 
-**FIRST STEP**
+* **FIRST STEP**
 
 Because of simplicity, IFME uses configuration files for plug-ins. You need your binaries and a configuration file(*.ini) under your plugin folder. Let's say all you need is "myplugin.exe" and "myplugin.dll", then you should copy these two files inside "myplugin" folder.
 It should look like this:
@@ -18,7 +18,7 @@ It should look like this:
 
 After all files are ready inside your folder, you should edit your configuration file.
 
-**INI FILE EXPLAINED**
+* **INI FILE EXPLAINED**
 
 There are different sections and tags. Sections are enclosed in  [square brackets]. Tags are defined by "=" Space before and after "=" is important. Below these are explained. Don't include quotation marks!
 
@@ -136,6 +136,7 @@ bitrate = --vbr
 
 advance = --damn-slow
 
+* **FINALLY**
 
 You need to define extension but IFME will take care of the filename. So don't type something like "0001.wav"
 
