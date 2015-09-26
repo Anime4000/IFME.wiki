@@ -118,7 +118,7 @@ advance = --damn-slow
 You need to define extension but IFME will take care of the *filename*. So don't type something like `0001.wav`
 
 After you edit everything, you can save your file and IFME will load it next time you start. 
-You need to make different ***.ini** files for different working modes like cbr vbr etc.. All should be in the same folder with your executable.<br>
+You need to make different `*.ini` files for different working modes like cbr vbr etc.. All should be in the same folder with your executable.<br>
 so a naming scheme like this would be useful:<br>
 
 * `_oggcoder-cbr.ini`
