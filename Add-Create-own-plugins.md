@@ -80,7 +80,7 @@ There are different sections and tags. Sections are enclosed in  `[square bracke
 ## Example
 For a command like this:
 
-`myencoder -input "input file" --vbr -2.80 --damn-slow -output "output file".ogg`
+`enc.exe -input "input file" --vbr -2.80 --damn-slow -output "output file".ogg`
 
 you need something like this:
 
@@ -102,7 +102,7 @@ update = http://example.com/update/plugins/windows/32bit/aae.txt
 download = http://example.com/project/ifme/plugins/windows/32bit/aae.ifx
 
 [app]
-bin = myencoder
+bin = enc.exe
 ext = ogg
 quality = -1.0,-2.80,-3.2,-5
 default = -2.80
