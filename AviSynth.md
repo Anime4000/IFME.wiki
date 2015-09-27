@@ -11,7 +11,7 @@ There are have two type of AviSynth, Single Thread (ST) and Multi Thread (MT), m
 
 * Download latest [AviSynth 2.6+](http://avisynth.nl/index.php/Main_Page#Official_builds) and then install.
 * Download latest [AviSynth 2.6+ MT](http://forum.doom9.org/showthread.php?t=148782)
-* Extract and replace `avisynth.dll` at `system32`
+* Extract and replace `avisynth.dll` at `SysWOW64` or `system32`
 
 ### Verify Installation
 With IFME 5, you can check your AviSynth installation :+1:
