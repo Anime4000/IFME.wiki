@@ -15,7 +15,7 @@ It should look like this:
 
 After all files are ready inside your folder, you should edit your configuration file.
 
-### INI FILE EXPLAINED
+## INI FILE EXPLAINED
 There are different sections and tags. Sections are enclosed in  `[square brackets]`. Tags are defined by `=` Space before and after `=` is important. Below these are explained. Don't include quotation marks!
 
 **[info]**<br>
@@ -77,7 +77,7 @@ There are different sections and tags. Sections are enclosed in  `[square bracke
 **advance =** `parameter`<br>
 *Visible and editable via "Extra command line" textbox on program window. Example: `--cpu-threads 4`*
 
-### Example
+## Example
 For a command like this:
 
 `myencoder -input "input file" --vbr -2.80 --damn-slow -output "output file".ogg`
