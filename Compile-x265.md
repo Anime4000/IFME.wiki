@@ -97,4 +97,4 @@ set CC=icl -c /Qoption,cpp,--no_user_defined_literals
 set CXX=icl -c /Qoption,cpp,--no_user_defined_literals
 cmake -G "NMake Makefiles" ..\..\source && cmake-gui ..\..\source
 ```
-*Make sure `yasm.exe` is installed on `system32` folder*
+*Make sure `yasm.exe` is installed on `Windows` folder, not `system32` or `SysWOW64`*
