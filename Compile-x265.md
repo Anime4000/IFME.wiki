@@ -3,6 +3,9 @@ This page allow to compile & build for
 * Microsoft Visual Studio 2015
 * Intel C Compiler 2016
 
+## Note
+Make sure `yasm.exe` is installed on `Windows` folder, not `system32` or `SysWOW64`
+
 # Compile Code
 ## Microsoft Visual Studio 2015
 ### build-all.bat
@@ -93,8 +96,7 @@ if "%ICPP_COMPILER16%" == "" (
   exit 1
 )
 call "%ICPP_COMPILER16%\bin\compilervars.bat" intel64
-set CC=icl -c /Qoption,cpp,--no_user_defined_literals
-set CXX=icl -c /Qoption,cpp,--no_user_defined_literals
+set CC=icl /Qstd=c++11 /Qoption,cpp,--no_user_defined_literals
+set CXX=icl /Qstd=c++11 /Qoption,cpp,--no_user_defined_literals
 cmake -G "NMake Makefiles" ..\..\source && cmake-gui ..\..\source
 ```
-*Make sure `yasm.exe` is installed on `Windows` folder, not `system32` or `SysWOW64`*
