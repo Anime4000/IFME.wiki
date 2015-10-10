@@ -82,6 +82,9 @@ if exist x265.sln (
 
 pause
 ```
+###
+Add `-T "Intel C++ Compiler XE 16.0"` after `-G "Visual Studio 14 Win64"` in order to use Intel Compiler via Visual Studio
+
 ## Intel C Compiler 2016
 ### make-makefile.bat
 ```
