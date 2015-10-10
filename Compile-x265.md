@@ -1,42 +1,88 @@
-# Build & Compile x265
-This page allow to compile & build for
+# Compile x265 for IFME
+In this guide, you will able to compile for **Internet Friendly Media Encoder** and it will generate 8bit, 10bit and 12bit.
+
+* MSYS
+* Visual Studio 2013
 * Visual Studio 2015
 * Intel C Compiler 2016 (with Visual Studio 2013)
+* Extra: Linux GCC
 
-## Note
+## Before Start
+Install these:
+
+* [MSYS](http://xhmikosr.1f0.de/tools/msys/)
+* [TortoiseHg](http://tortoisehg.org/)
+* [CMake](http://www.cmake.org/cmake/resources/software.html)
+* [`yasm`](http://www.tortall.net/projects/yasm/releases)
+
+
 Make sure `yasm.exe` is installed on `Windows` folder, not `system32` or `SysWOW64`
 
-# Compile Code
-## Microsoft Visual Studio 2015
-### build-all.bat
+# Compile
+## MSYS
+### make-ifme.sh
+```shell
+#!/bin/sh
+
+# This script for building x265 for Internet Friendly Media Encoder
+# compiled binaries will place here
+
+# 8bit
+cmake -G "MSYS Makefiles" -DCMAKE_TOOLCHAIN_FILE=toolchain-x86_64-w64-mingw32.cmake ../../source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON
+make
+mv x265.exe x265-08.exe
+
+# 10bit
+cmake -G "MSYS Makefiles" -DCMAKE_TOOLCHAIN_FILE=toolchain-x86_64-w64-mingw32.cmake ../../source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON -DHIGH_BIT_DEPTH=ON -DMAIN12=OFF
+make
+mv x265.exe x265-10.exe
+
+# 12bit
+cmake -G "MSYS Makefiles" -DCMAKE_TOOLCHAIN_FILE=toolchain-x86_64-w64-mingw32.cmake ../../source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON -DHIGH_BIT_DEPTH=ON -DMAIN12=ON
+make
+mv x265.exe x265-12.exe
 ```
+
+## Visual Studio 2013
+### build-ifme.cmd
+```Batchfile
+:: This script for building x265 for Internet Friendly Media Encoder
+:: compiled binaries will placed on "Release" folder
 @echo off
-if "%VS140COMNTOOLS%" == "" (
-  msg "%username%" "Visual Studio 14 not detected"
+if "%VS120COMNTOOLS%" == "" (
+  msg "%username%" "Visual Studio 12 not detected"
   exit 1
 )
-if not exist x265.sln (
-  call make-solutions.bat
-)
+
+call "%VS120COMNTOOLS%\..\..\VC\vcvarsall.bat"
+
+:: 8 bit
+cmake -G "Visual Studio 12 Win64" ..\..\source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON
 if exist x265.sln (
-  call "%VS140COMNTOOLS%\..\..\VC\vcvarsall.bat"
   MSBuild /property:Configuration="Release" x265.sln
-  MSBuild /property:Configuration="Debug" x265.sln
-  MSBuild /property:Configuration="RelWithDebInfo" x265.sln
+  move /y Release\x265.exe Release\x265-08.exe
 )
 
+:: 10bit
+cmake -G "Visual Studio 12 Win64" ..\..\source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON -DHIGH_BIT_DEPTH=ON -DMAIN12=OFF
+if exist x265.sln (
+  MSBuild /property:Configuration="Release" x265.sln
+  move /y Release\x265.exe Release\x265-10.exe
+)
+
+:: 12bit
+cmake -G "Visual Studio 12 Win64" ..\..\source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON -DHIGH_BIT_DEPTH=ON -DMAIN12=ON
+if exist x265.sln (
+  MSBuild /property:Configuration="Release" x265.sln
+  move /y Release\x265.exe Release\x265-12.exe
+)
 ```
-### make-solutions.bat
-```
-@echo off
-::
-:: run this batch file to create a Visual Studio solution file for this project.
-:: See the cmake documentation for other generator targets
-::
-cmake -G "Visual Studio 14 Win64" ..\..\source && cmake-gui ..\..\source
-```
-### multilib.bat
-```
+
+## Visual Studio 2015
+### build-ifme.cmd
+```Batchfile
+:: This script for building x265 for Internet Friendly Media Encoder
+:: compiled binaries will placed on "Release" folder
 @echo off
 if "%VS140COMNTOOLS%" == "" (
   msg "%username%" "Visual Studio 14 not detected"
@@ -45,61 +91,94 @@ if "%VS140COMNTOOLS%" == "" (
 
 call "%VS140COMNTOOLS%\..\..\VC\vcvarsall.bat"
 
-@mkdir 12bit
-@mkdir 10bit
-@mkdir 8bit
-
-@cd 12bit
-cmake -G "Visual Studio 14 Win64" ../../../source -DHIGH_BIT_DEPTH=ON -DEXPORT_C_API=OFF -DENABLE_SHARED=OFF -DENABLE_CLI=OFF -DMAIN12=ON
+:: 8 bit
+cmake -G "Visual Studio 14 Win64" ..\..\source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON
 if exist x265.sln (
   MSBuild /property:Configuration="Release" x265.sln
-  copy/y Release\x265-static.lib ..\8bit\x265-static-main12.lib
+  move /y Release\x265.exe Release\x265-08.exe
 )
 
-@cd ..\10bit
-cmake -G "Visual Studio 14 Win64" ../../../source -DHIGH_BIT_DEPTH=ON -DEXPORT_C_API=OFF -DENABLE_SHARED=OFF -DENABLE_CLI=OFF
+:: 10bit
+cmake -G "Visual Studio 14 Win64" ..\..\source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON -DHIGH_BIT_DEPTH=ON -DMAIN12=OFF
 if exist x265.sln (
   MSBuild /property:Configuration="Release" x265.sln
-  copy/y Release\x265-static.lib ..\8bit\x265-static-main10.lib
+  move /y Release\x265.exe Release\x265-10.exe
 )
 
-@cd ..\8bit
-if not exist x265-static-main10.lib (
-  msg "%username%" "10bit build failed"
-  exit 1
-)
-if not exist x265-static-main12.lib (
-  msg "%username%" "12bit build failed"
-  exit 1
-)
-cmake -G "Visual Studio 14 Win64" ../../../source -DEXTRA_LIB="x265-static-main10.lib;x265-static-main12.lib" -DLINKED_10BIT=ON -DLINKED_12BIT=ON
+:: 12bit
+cmake -G "Visual Studio 14 Win64" ..\..\source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON -DHIGH_BIT_DEPTH=ON -DMAIN12=ON
 if exist x265.sln (
   MSBuild /property:Configuration="Release" x265.sln
-  :: combine static libraries (ignore warnings caused by winxp.cpp hacks)
-  move Release\x265-static.lib x265-static-main.lib
-  LIB.EXE /ignore:4006 /ignore:4221 /OUT:Release\x265-static.lib x265-static-main.lib x265-static-main10.lib x265-static-main12.lib
+  move /y Release\x265.exe Release\x265-12.exe
 )
-
-pause
 ```
+
 ### Use Intel instead of Microsoft compiler
 Add `-T "Intel C++ Compiler XE 16.0"` after `-G "Visual Studio 14 Win64"` in order to use Intel Compiler via Visual Studio. [Note](https://software.intel.com/en-us/articles/build-the-visual-c-2010-project-with-msbuild-and-intel-c-compiler-from-command-line)
 
 ## Intel C Compiler 2016
-### make-makefile.bat
+### make-ifme.cmd
 ```
 @echo off
 ::
 :: run this batch file to create an Intel C++ 2016 NMake makefile for this project.
 :: See the cmake documentation for other generator targets
 ::
+
+if "%VS120COMNTOOLS%" == "" (
+  msg "%username%" "Visual Studio 12 not detected"
+  exit 1
+)
+
 if "%ICPP_COMPILER16%" == "" (
   msg "%username%" "Intel C++ 2016 not detected"
   pause
   exit 1
 )
+
 call "%ICPP_COMPILER16%\bin\compilervars.bat" intel64
+
 set CC=icl /Qstd=c++11 /Qoption,cpp,--no_user_defined_literals
 set CXX=icl /Qstd=c++11 /Qoption,cpp,--no_user_defined_literals
-cmake -G "NMake Makefiles" ..\..\source && cmake-gui ..\..\source
+
+:: 8bit
+cmake -G "NMake Makefiles" ..\..\source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON
+nmake
+move /y x265.exe x265-08.exe
+
+:: 10bit
+cmake -G "NMake Makefiles" ..\..\source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON -DHIGH_BIT_DEPTH=ON -DMAIN12=OFF
+nmake
+move /y x265.exe x265-10.exe
+
+:: 12bit
+cmake -G "NMake Makefiles" ..\..\source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON -DHIGH_BIT_DEPTH=ON -DMAIN12=ON
+nmake
+move /y x265.exe x265-12.exe
+
+pause
+```
+
+## Extra: Linux GCC
+### make-ifme.bash
+```Shell
+#!/bin/bash
+# Run this from within a bash shell
+
+# 8bit
+cmake -G "Unix Makefiles" ../../source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON
+make
+mv x265 x265-08
+
+# 10bit
+cmake -G "Unix Makefiles" ../../source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON -DHIGH_BIT_DEPTH=ON -DMAIN12=OFF
+make
+mv x265 x265-10
+
+# 12bit
+cmake -G "Unix Makefiles" ../../source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON -DHIGH_BIT_DEPTH=ON -DMAIN12=ON
+make
+mv x265 x265-12
+
+echo "DONE!"
 ```
