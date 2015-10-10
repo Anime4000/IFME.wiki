@@ -1,7 +1,7 @@
 # Build & Compile x265
 This page allow to compile & build for
-* Microsoft Visual Studio 2015
-* Intel C Compiler 2016
+* Visual Studio 2015
+* Intel C Compiler 2016 (with Visual Studio 2013)
 
 ## Note
 Make sure `yasm.exe` is installed on `Windows` folder, not `system32` or `SysWOW64`
