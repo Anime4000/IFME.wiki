@@ -15,27 +15,27 @@ http://www.cuetools.net/wiki/FLACCL#Download
 
 NEWER VERSION<br>
 you will need these files inside your "flaccl" folder: <br> 
-CUETools.Codecs.dll
-CUETools.Codecs.FLACCL.dll
-CUETools.Codecs.FLAKE.dll
-CUETools.FLACCL.cmd.exe
-flac.cl
+CUETools.Codecs.dll<br>
+CUETools.Codecs.FLACCL.dll<br>
+CUETools.Codecs.FLAKE.dll<br>
+CUETools.FLACCL.cmd.exe<br>
+flac.cl<br>
 OpenCLNet.dll<br>
 FLACCL ini https://onedrive.live.com/redir?resid=6C7F09DE3FC7148C!13320&authkey=!ALU71jpkyzzQLpA&ithint=file%2cini<br><br>
 
 
 OLDER VERION (FlaCuda or FLACCL v0.3)<br>
 I prefer to use "flacuda" as folder name and rename either exe to "flacuda.exe", this way INI file works with either one.<br>
-CUETools.Codecs.dll
-CUETools.Codecs.FLACCL.dll
-CUETools.Codecs.FLAKE.dll
-flac.cl
-flacuda.exe
+CUETools.Codecs.dll<br>
+CUETools.Codecs.FLACCL.dll<br>
+CUETools.Codecs.FLAKE.dll<br>
+flac.cl<br>
+flacuda.exe<br>
 OpenCLNet.dll<br><br>
 
 OpenCL related files my not be available for FlaCuda(since it is only designed for CUDA)<br>
 FlaCuda ini https://onedrive.live.com/redir?resid=6C7F09DE3FC7148C!13319&authkey=!AESEE9auRn6x8Sc&ithint=file%2cini
 
 <br><br>
-If you have more alternatives, feel free to share.
+If you have more alternatives, feel free to share.<br>
 -SailorOnDaTea
