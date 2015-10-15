@@ -1,7 +1,7 @@
-There aren't many FLAC encoders that use GPU acceleration. Flacuda or FLACCL (formerly FlaCuda) is one I know about. Due to incompatibility between versions and hardware, our developer decided not to include it by default.<br>
+There aren't many FLAC encoders that use GPU acceleration. FLACCL (formerly FlaCuda) is one I know about. Due to incompatibility between versions and hardware, our developer decided not to include it by default.<br>
 
 Latest flaccl from cuetools (2.1.5) won't work on older graphic cards.
-Therefore some users need to use older version older version of flaccl(0.3)instead.
+Therefore some users need to use older version flaccl(0.3)instead.
 
 Old version called FlaCuda is designed for nVidia CUDA instead of OpenCL so with ATI it probably won't work at all.(anyone tried?). FLACCL v0.3 and below designed for OpenCL and works like FlaCuda. Older GPU with lower CUDA version is compatible with this. New FLACCL versions are incompatible with some CUDA GPUs, mostly won't work with older CUDA version GPU.
 
