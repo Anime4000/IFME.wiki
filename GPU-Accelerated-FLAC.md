@@ -8,7 +8,7 @@ Old version called FlaCuda is designed for nVidia CUDA instead of OpenCL so with
 Beside, FlaCuda and older FLACCL (v0.3) both won't recognize parameters like "--lax" and "--ignore-chunk-sizes", they will simply give error.
 However they supports non-standard 9,10,11 compression levels without "--lax". You need "--lax" to use these levels with newer FLACCL or it obeys to FLAC standards.<br><br>
 
-Also both encoders need a value after "--cpu-threads"  (ex: --cpu-threads 2,--cpu-threads4,--cpu-threads6...) , otherwise they won't automatically detect CPU count and will give error when "--cpu-threads" used (All versions support this parameter.)<br><br>
+Also both encoders need a value after "--cpu-threads"  (ex: --cpu-threads 2,--cpu-threads 4,--cpu-threads 6...) , otherwise they won't automatically detect CPU count and will give error when "--cpu-threads" used (All versions support this parameter.)<br><br>
 
 You can download binaries from cuetools page:<br>
 http://www.cuetools.net/wiki/FLACCL#Download 
