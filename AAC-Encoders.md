@@ -1,7 +1,15 @@
+**Update:** From now on IFME uses **stdin** for audio encoders instead of **WAV temp file.** This required some modifications to **INI** files. Here are some for QAAC and NeroAAC tested with v5.1.6 on win7x64:<br>
+32-bit QAAC<br>
+https://onedrive.live.com/redir?resid=6C7F09DE3FC7148C%2113323&authkey=%21AIc2oA0kLa45BxA&ithint=file%2C7z<br>
+64-bit QAAC<br>
+https://onedrive.live.com/redir?resid=6C7F09DE3FC7148C%2113324&authkey=%21AMrTOmg6EnstyQI&ithint=file%2C7z<br>
+Nero AAC<br>
+https://onedrive.live.com/redir?resid=6C7F09DE3FC7148C%2113326&authkey=%21ALSmP6lk7qyZDy4&ithint=file%2C7z<br><br>
+
 Nice, there are people asking about different codecs. AAC is good, and there are many free tools to enjoy it. So why not use them with IFME?<br><br>
 
 
-By default you have FAAC encoder. You may or may not like it. In case you want to try something else, there are options like Nero and Apple encoders. Unfortunately these won't work on Linux. So you should use windows version.<br><br>
+By default you have FAAC encoder. You may or may not like it. In case you want to try something else, there are options like Nero and Apple encoders. Unfortunately SOME won't work on Linux. So you need windows version.<br><br>
 
 
 to use Apple's encoder outside Apple's software, you need a tool called QAAC.<br>
@@ -28,4 +36,3 @@ Nero only have 32 bit encoder but it works on either system.<br>
 
 If you have other AAC encoders or customized INI files for these two, feel free to share your own. Please respect licenses. The more the merrier.<br>
 -SailorOnDaTea
-
