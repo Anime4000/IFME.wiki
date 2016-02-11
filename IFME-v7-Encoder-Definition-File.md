@@ -3,7 +3,7 @@ Video
 [config]
 guid = deadbeef-0265-0265-0265-026502650265
 type = video
-format = mp4
+mp4 = True
 
 [properties]
 name = x265 HEVC Encoder (GCC 5.2)
@@ -78,7 +78,7 @@ Audio
 [config]
 guid = deadbeef-eaac-eaac-eaac-eaaceaaceaac
 type = audio
-format = mp4
+mp4 = True
 
 [properties]
 name = Nero ACC Encoder
@@ -91,10 +91,14 @@ web = http://www.nero.com/enu/company/about-nero/nero-aac-codec.php
 version =
 download =
 
-[audio.app]
-bin = faac
+[audio]
 ext = mp4
 mode = 3
+frequency = 0,8000,12000,16000,22050,24000,32000,44100,48000,96000,192000
+channel = 0,1,2
+
+[audio.app]
+bin = faac
 
 [audio.arg]
 input = -if -
