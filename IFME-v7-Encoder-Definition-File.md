@@ -16,13 +16,17 @@ web = http://x265.org/
 version =
 download =
 
-[video.app]
-bin = x265-{0}
+[video]
 ext = hevc
 bitdepth = 8,10,12
 preset = ultrafast,superfast,veryfast,faster,fast,medium,slow,slower,veryslow,placebo
 tune = psnr,ssim,grain,zerolatency,fastdecode
 mode = 3
+
+[video.app]
+8 = x265-08.exe
+10 = x265-10.exe
+12 = x265-12.exe
 
 [video.arg]
 y4m = -y4m
