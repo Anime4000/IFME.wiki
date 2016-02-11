@@ -35,6 +35,9 @@ framecount = -f
 [video.mod.0]
 name = Single pass, Quality-based
 arg = --crf
+type = float
+dp = 1
+step = 0.1
 min = 0
 max = 51
 default = 28
@@ -43,6 +46,9 @@ multipass = False
 [video.mod.1]
 name = Single pass, Target bitrate (kbps)
 arg = --bitrate
+type = int
+dp = 0
+step = 1024
 min = 0
 max = 10485760
 default = 1024
@@ -51,6 +57,9 @@ multipass = False
 [video.mod.2]
 name = Multi pass, Target bitrate (kbps)
 arg = --bitrate
+type = int
+dp = 0
+step = 1024
 min = 0
 max = 10485760
 default = 1024
