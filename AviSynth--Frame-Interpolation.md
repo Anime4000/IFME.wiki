@@ -12,7 +12,7 @@ To convert, you need [AviSynth+ installed](https://github.com/Anime4000/IFME/wik
 ### Install & Extract
 * Install **AviSynth+**
 * Extract **AvsPmod** any where *make AvsPmod.exe shortcut if need*
-* Extract **SVPFlow** `plugin` & `plugin64` into `C:\Program Files (x86)\AviSynth+`
+* Extract **SVPFlow** `plugins` & `plugins64` into `C:\Program Files (x86)\AviSynth+`
 
 ### Check SVPFlow install
 ![Screenshot](http://i.imgur.com/8z3hUK3.png)
