@@ -22,9 +22,21 @@ To convert, you need [AviSynth+ installed](https://github.com/Anime4000/IFME/wik
 * Paste and Edit this script
 ```
 Video="robot_imouto.mp4"
-Cores=4
+Core=4
+NewNum=120
+NewDen=1
+Preset="Medium"
+Tuning="Film"
+UseGPU=true
 
 DirectShowSource(Video).ConvertToYV12()
-
-InterFrame(Cores=Cores, Preset="Medium", Tuning="Film", NewNum=120, NewDen=1, GPU=true)
+InterFrame(Cores=Core, Preset=Preset, Tuning=Tuning, NewNum=NewNum, NewDen=NewDen, GPU=UseGPU)
 ```
+### Script Explanation
+* `Video=` (string) Path of video file *only file name will assume video & script in same folder*
+* `Core=` (int) How many CPU core need to use
+* `NewNum=` (int) How many fps
+* `NewDen=` (int) Divide how many fps, eg: 59.94fps = 60000 / 1001
+* `Preset=` (string) `"Medium"`, `"Fast"`, `"Faster"`, `"Fastest"`
+* `Tuning=` (string) `"Film"`, `"Animation"`, `"Fast"`, `"Weak"`
+* `UseGPU=` Use nVidia/AMD GPU for acceleration
