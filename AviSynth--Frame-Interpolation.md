@@ -38,5 +38,17 @@ InterFrame(Cores=Core, Preset=Preset, Tuning=Tuning, NewNum=NewNum, NewDen=NewDe
 * `NewNum=` (int) How many fps
 * `NewDen=` (int) Divide how many fps, eg: 59.94fps = 60000 / 1001
 * `Preset=` (string) `"Medium"`, `"Fast"`, `"Faster"`, `"Fastest"`
-* `Tuning=` (string) `"Film"`, `"Animation"`, `"Fast"`, `"Weak"`
+* `Tuning=` (string) `"Film"`, `"Smooth"`, `"Fast"`, `"Weak"`
 * `UseGPU=` Use nVidia/AMD GPU for acceleration
+
+### Encode!
+Save your script
+![AvsPmod](http://i.imgur.com/qsgaUWx.png)
+
+Import to IFME
+![IFME](http://i.imgur.com/r0Ln87c.png)
+
+Encode
+![x265](http://i.imgur.com/ES0bzpt.png)
+
+ENJOY!!!
