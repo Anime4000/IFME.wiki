@@ -4,12 +4,15 @@ In this guide, you will able to install and use AviSynth+
 Download and Install these
 
 * [AviSynth+](https://github.com/AviSynth/AviSynthPlus/releases)
-* [AvsPmod](https://github.com/AvsPmod/AvsPmod/releases) *A AviSynth script editor*
+* [AvsPmod](https://github.com/AvsPmod/AvsPmod/releases) *AviSynth script editor*
+
+## Install
+Install AviSynth+ and than extract AvsPmod
 
 ## Test
 After done installing, test if AviSynth+ working properly with IFME
 
-Create a blank file with `.avs` file extension and then save.
+Open AvsPmod, paste this code and save!
 ```
 Video="kawaii_animu.mp4"
 DirectShowSource(Video).ConvertToYV12()
