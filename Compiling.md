@@ -45,7 +45,7 @@ cd ..
 Compiling mkvtoolnix static can be very hard, try this.
 #### Get development files
 ```
-sudo apt install libogg-dev libvorbis-dev zlib1g-dev libxslt-dev docbook-xsl qtbase5-dev libflac-dev liblzo2-dev libbz2-dev libmagic-dev po4a xsltproc
+sudo apt install rake libogg-dev libvorbis-dev zlib1g-dev libxslt-dev xsltproc docbook-xsl qtbase5-dev libflac-dev liblzo2-dev libbz2-dev libmagic-dev po4a
 ```
 
 #### Get LibBoost
