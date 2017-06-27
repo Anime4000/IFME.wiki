@@ -12,7 +12,7 @@ In this tutorial, I using Ubuntu 16.04
 ## Download and Install
 ### Development Tools
 ```
-sudo apt install build-essential autoconf git libssl-dev zlib1g-dev
+sudo apt install build-essential autoconf git libssl-dev zlib1g-dev clang
 ```
 By default Ubuntu ship with older version of GCC, we need to update to the latest version
 ```
