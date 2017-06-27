@@ -84,6 +84,8 @@ cd ..
 git clone https://github.com/mbunkus/mkvtoolnix
 cd mkvtoolnix
 git checkout release-13.0.0
+git submodule init
+git submodule update
 ./autogen.sh
 ./configure --enable-static --enable-static-qt --enable-magic
 rake
