@@ -34,6 +34,7 @@ sudo apt install mono-complete
 ### MP4Box
 ```
 wget https://github.com/gpac/gpac/archive/v0.7.0.tar.gz
+tar -xvf v0.7.0.tar.gz
 cd v0.7.0
 ./configure --enable-static-bin --static-mp4box --static-modules
 make
