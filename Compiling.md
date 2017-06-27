@@ -45,7 +45,7 @@ cd ..
 Compiling mkvtoolnix static can be very hard, try this.
 #### Get development files
 ```
-sudo apt install rake libogg-dev libvorbis-dev zlib1g-dev libxslt-dev xsltproc docbook-xsl qtbase5-dev libflac-dev liblzo2-dev libbz2-dev libmagic-dev po4a
+sudo apt install ruby rake libogg-dev libvorbis-dev zlib1g-dev libxslt-dev xsltproc docbook-xsl qtbase5-dev libflac-dev liblzo2-dev libbz2-dev libmagic-dev po4a
 ```
 
 #### Get LibBoost
@@ -54,28 +54,6 @@ wget https://dl.bintray.com/boostorg/release/1.64.0/source/boost_1_64_0.tar.gz
 cd boost_1_64_0
 ./bootstrap.sh --prefix=/usr/local
 sudo ./b2 --without-mpi variant=release link=static threading=multi install
-cd ..
-```
-
-#### Get LibEBML
-```
-wget https://dl.matroska.org/downloads/libebml/libebml-1.3.4.tar.bz2
-tar -xvf libebml-1.3.4.tar.bz2
-cd libebml-1.3.4
-./configure --enable-static
-make
-sudo make install
-cd ..
-```
-
-#### Get LibMatroska
-```
-wget https://dl.matroska.org/downloads/libmatroska/libmatroska-1.4.7.tar.bz2
-tar -xvf libmatroska-1.4.7.tar.bz2
-cd libmatroska-1.4.7
-./configure --enable-static
-make
-sudo make install
 cd ..
 ```
 
