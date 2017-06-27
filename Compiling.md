@@ -12,16 +12,15 @@ In this tutorial, I using Ubuntu 16.04
 ## Download and Install
 ### Development Tools
 ```
-sudo apt install build-essential autoconf git libssl-dev zlib1g-dev clang
+sudo apt install build-essential software-properties-common autoconf git libssl-dev zlib1g-dev clang
 ```
 By default Ubuntu ship with older version of GCC, we need to update to the latest version
 ```
-sudo add-apt-repository ppa:jonathonf/gcc-7.1
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y
 sudo apt-get update
 sudo apt-get install gcc-7 g++-7
-update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 60 --slave /usr/bin/g++ g++ /usr/bin/g++-7
-update-alternatives --config gcc
-
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 60 --slave /usr/bin/g++ g++ /usr/bin/g++-7
+sudo update-alternatives --config gcc
 ```
 
 ### Mono Runtime
