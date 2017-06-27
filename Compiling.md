@@ -86,4 +86,7 @@ cd mkvtoolnix
 git checkout release-13.0.0
 ./autogen.sh
 ./configure --enable-static --enable-static-qt --enable-magic
+rake
 ```
+
+get rekt
