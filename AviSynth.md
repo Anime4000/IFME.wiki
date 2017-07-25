@@ -3,7 +3,7 @@ In this guide, you will able to install and use AviSynth+
 ## Download
 Download and Install these
 
-* [AviSynth+](https://github.com/AviSynth/AviSynthPlus/releases)
+* [AviSynth+](https://github.com/pinterf/AviSynthPlus/releases)
 * [AvsPmod](https://github.com/AvsPmod/AvsPmod/releases) *AviSynth script editor*
 
 ## Install
