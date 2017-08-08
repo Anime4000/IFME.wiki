@@ -4,10 +4,11 @@ In this guide, you will able to install and use AviSynth+
 Download and Install these
 
 * [AviSynth+](https://www.dropbox.com/sh/oxx5cm9hkbpj5oz/AAC_nKqyuFCSriPPNRm9oRzva/AviSynth%2B%20r2294.7z?dl=0)
-* [AvsPmod](https://github.com/AvsPmod/AvsPmod/releases) *AviSynth script editor*
+* [AvsPmod](https://github.com/AvsPmod/AvsPmod/releases) *Script editor*
 
 ## Install
-Install AviSynth+ and than extract AvsPmod
+* Install **AviSynth+** with default options
+* Open **AvsPmod** file and extract anywhere you like. To run, open `AvsPmod.exe`
 
 ## Test
 After done installing, test if AviSynth+ working properly with IFME
