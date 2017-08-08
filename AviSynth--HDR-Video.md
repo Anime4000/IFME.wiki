@@ -2,16 +2,12 @@
 Convert regular video into HDR video, more vivid, more realistic.
 
 ## Install
-To convert, you need [AviSynth+ installed](https://github.com/Anime4000/IFME/wiki/AviSynth#download) on your computer.
+If you don't have AviSynth+ installed, please follow this [instruction](https://github.com/Anime4000/IFME/wiki/AviSynth) before proceed.
 
 ### Get these file before proceed
-* [AviSynth+](https://www.dropbox.com/sh/oxx5cm9hkbpj5oz/AAC_nKqyuFCSriPPNRm9oRzva/AviSynth%2B%20r2294.7z?dl=0)
-* [AvsPmod](https://github.com/AvsPmod/AvsPmod/releases) *script editor*
 * [HDRAGC](https://sourceforge.net/projects/ifme/files/avisynth%2B/avisynth%2B_svpflow.7z/download) *AviSynth+ HDR plugins*
 
 ### Install & Extract
-* Install **AviSynth+**
-* Extract **AvsPmod** any where *make AvsPmod.exe shortcut if need*
 * Extract **HDRAGC** `plugins\AGC.dll` into `C:\Program Files (x86)\AviSynth+\plugins`
 
 ## Let's Start
