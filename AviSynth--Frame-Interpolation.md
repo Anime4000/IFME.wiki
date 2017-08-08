@@ -2,16 +2,12 @@
 Make your video more smoother and more real, plus helps reduce eye strains, most Smart TV has this feature, for example **Sony MotionFlow XR 240**.
 
 ## Install
-To convert, you need [AviSynth+ installed](https://github.com/Anime4000/IFME/wiki/AviSynth#download) on your computer.
+If you don't have AviSynth+ installed, please follow this [instruction](https://github.com/Anime4000/IFME/wiki/AviSynth) before proceed.
 
 ### Get these file before proceed
-* [AviSynth+](https://www.dropbox.com/sh/oxx5cm9hkbpj5oz/AAC_nKqyuFCSriPPNRm9oRzva/AviSynth%2B%20r2294.7z?dl=0)
-* [AvsPmod](https://github.com/AvsPmod/AvsPmod/releases) *script editor*
 * [SVPFlow](https://sourceforge.net/projects/ifme/files/avisynth%2B/avisynth%2B_svpflow.7z/download) *AviSynth+ Frame Interpolation plugins*
 
 ### Install & Extract
-* Install **AviSynth+**
-* Extract **AvsPmod** any where *make AvsPmod.exe shortcut if need*
 * Extract **SVPFlow** `plugins` & `plugins64` into `C:\Program Files (x86)\AviSynth+`
 
 ### Check SVPFlow install
