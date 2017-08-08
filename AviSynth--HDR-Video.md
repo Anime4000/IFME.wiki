@@ -8,7 +8,7 @@ If you don't have AviSynth+ installed, please follow this [instruction](https://
 * [HDRAGC](https://sourceforge.net/projects/ifme/files/avisynth%2B/avisynth%2B_svpflow.7z/download) *AviSynth+ HDR plugins*
 
 ### Install & Extract
-* Extract **HDRAGC** `plugins\AGC.dll` into `C:\Program Files (x86)\AviSynth+\plugins`
+* Extract **HDRAGC** `AGC.dll` into `C:\Program Files (x86)\AviSynth+\plugins`
 
 ## Let's Start
 Add this code to any existing `avs` script, and any lines (before video of course)
