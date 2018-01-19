@@ -2,7 +2,6 @@
 
 [InterFrame by spirton](http://www.spirton.com/interframe/) not high quality enough, I create simple script that communicate directly SVP library. There are 3 JSON script for visual/gpu tweaking
 
-You can find more properties [here](https://www.svp-team.com/wiki/Manual:SVPflow)
 ```avisynth
 # Script created by Anime4000 for IFME
 # SVP Parameters can be found here: https://www.svp-team.com/wiki/Manual:SVPflow
@@ -75,4 +74,9 @@ smooth=SVSmoothFps(input, super, vectors, smoothfps_params, mt=threads)
 smooth
 ```
 * save it as `anyname.avs` 😄 
+* You can find more properties [here](https://www.svp-team.com/wiki/Manual:SVPflow)
+* Please use Latest AviSynth+ *If have installed SVP you can skip to download latest AviSynth+*
 * This script will use GPU by default.
+
+Known bug
+* If you using AMD Radeon Adrenalin driver, please use 64-bit decoder
