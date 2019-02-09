@@ -52,8 +52,9 @@ global smoothfps_params = """
 {
     gpuid: 21,
     rate: {
-        num: 2,
-        den: 1
+        num: 120,
+        den: 1,
+        abs: true
     },
     algo: 13,
     mask: {
