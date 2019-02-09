@@ -129,7 +129,7 @@ global analyse_params   = "{main:{search:{coarse:{distance:-8,bad:{sad:2000,rang
 global smoothfps_params = "{gpuid:21,rate:{num:2,den:1},algo:13,scene:{}}"
 ```
 
-### High
+### High Settings
 This highest settings with little artifacts, need a decent PC to render in realtime
 #### Anime
 ```
