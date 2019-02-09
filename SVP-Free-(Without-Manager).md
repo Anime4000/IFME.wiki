@@ -5,7 +5,7 @@ Lately SVP no longer provide Free version, however, this guide can achieve same 
 # System Requirement
 To achieve realtime Smooth Video you need some decent hardware
 * 4 Core minimum with AVX Instruction Set *(Intel i7 2nd Gen or AMD FX 8000)*
-* 4GB RAM DDR2 800MHz *(SVP need fast RAM)*
+* 8GB RAM DDR2 800MHz *(SVP need fast RAM)*
 * Mid - High end GPU with 4GB GDDR5, 128 bit width is minimum, 256 bit recommended
 * At least Windows 7 64-bit
 
@@ -43,8 +43,9 @@ SetMemoryMax(6000)
 
 global threads=25
 
-LoadPlugin("C:\Program Files (x86)\SVP 4\plugins64\svpflow1.dll")
-LoadPlugin("C:\Program Files (x86)\SVP 4\plugins64\svpflow2.dll")
+# Uncomment if you want to use other version svpflow plugin
+#LoadPlugin("C:\Program Files (x86)\SVP 4\plugins64\svpflow1.dll")
+#LoadPlugin("C:\Program Files (x86)\SVP 4\plugins64\svpflow2.dll")
 
 SetFilterMTMode("DEFAULT_MT_MODE", 2)
 SetFilterMTMode("SVSuper", 1)
