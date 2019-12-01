@@ -42,6 +42,7 @@ cmake -G "MSYS Makefiles" -DCMAKE_TOOLCHAIN_FILE=toolchain-x86_64-w64-mingw32.cm
 make
 mv x265.exe x265-12.exe
 ```
+Just in case `CMAKE_AR-NOTFOUND` happen, try locate and add `-DCMAKE_AR=/mingw64/bin/ar` (msys2)
 
 ## Visual Studio 2013
 ### build-ifme.cmd
