@@ -66,7 +66,7 @@ DISTANCE=`hg log -r. --template {latesttagdistance}`
 echo -e repo: $REPO > $HG_ARCHIVAL
 echo -e node: $NODE >> $HG_ARCHIVAL
 echo -e branch: $BRANCH >> $HG_ARCHIVAL
-echo -e tag: ${TAG}+${DISTANCE}-${NODE:0:12} >> $HG_ARCHIVAL
+echo -e tag: ${TAG}+${DISTANCE}-${NODE:0:12}_ifme >> $HG_ARCHIVAL
 echo -e distance: $DISTANCE >> $HG_ARCHIVAL
 
 # 8bit
