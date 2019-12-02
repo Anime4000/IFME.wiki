@@ -43,15 +43,31 @@ make
 mv x265.exe x265-12.exe
 ```
 ## MSYS2
-```
+### make-ifme.sh
+```shell
 #!/bin/sh
 
 # This script for building x265 for Internet Friendly Media Encoder
-# compiled binaries will place here
+# Make a new folder under "x265/build/msys2"
 
 # This script will run under MSYS2 (https://www.msys2.org/)
 # with complete development package, GCC 9.2.0:
 # pacman -S --needed base-devel git subversion mercurial nasm yasm mingw-w64-x86_64-toolchain mingw-w64-x86_64-cmake mingw-w64-x86_64-qt5
+
+# MSYS2 have problem with CMake and HG to get version, this script will make .hg_archival.txt by tricking CMake
+HG_ARCHIVAL="../../.hg_archival.txt"
+
+REPO=`hg log -r. --template {node}`
+NODE=`hg log -r. --template {node}`
+BRANCH=`hg log -r. --template {branch}`
+TAG=`hg log -r. --template {latesttag}`
+DISTANCE=`hg log -r. --template {latesttagdistance}`
+
+echo -e repo: $REPO > $HG_ARCHIVAL
+echo -e node: $NODE >> $HG_ARCHIVAL
+echo -e branch: $BRANCH >> $HG_ARCHIVAL
+echo -e tag: ${TAG}+${DISTANCE}-${NODE:0:12} >> $HG_ARCHIVAL
+echo -e distance: $DISTANCE >> $HG_ARCHIVAL
 
 # 8bit
 cmake -G "MSYS Makefiles" -DCMAKE_AR=/mingw64/bin/ar -DCMAKE_BUILD_TYPE=RELEASE -DCMAKE_C_FLAGS_RELEASE="-O3 -DNDEBUG -march=znver2 -static" -DCMAKE_CXX_FLAGS_RELEASE="-O3 -DNDEBUG -march=znver2 -static" ../../source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON
