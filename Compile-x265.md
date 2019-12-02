@@ -63,11 +63,11 @@ BRANCH=`hg log -r. --template {branch}`
 TAG=`hg log -r. --template {latesttag}`
 DISTANCE=`hg log -r. --template {latesttagdistance}`
 
-echo -e repo: $REPO > $HG_ARCHIVAL
-echo -e node: $NODE >> $HG_ARCHIVAL
-echo -e branch: $BRANCH >> $HG_ARCHIVAL
-echo -e tag: ${TAG}+${DISTANCE}-${NODE:0:12}_ifme >> $HG_ARCHIVAL
-echo -e distance: $DISTANCE >> $HG_ARCHIVAL
+echo -e repo: ${REPO} > $HG_ARCHIVAL
+echo -e node: ${NODE:0:12} >> $HG_ARCHIVAL
+echo -e branch: ${BRANCH} >> $HG_ARCHIVAL
+echo -e tag: ${TAG}+${DISTANCE}_ifme-znver2 >> $HG_ARCHIVAL
+echo -e distance: ${DISTANCE} >> $HG_ARCHIVAL
 
 # 8bit
 cmake -G "MSYS Makefiles" -DCMAKE_AR=/mingw64/bin/ar -DCMAKE_BUILD_TYPE=RELEASE -DCMAKE_C_FLAGS_RELEASE="-O3 -DNDEBUG -march=znver2 -static" -DCMAKE_CXX_FLAGS_RELEASE="-O3 -DNDEBUG -march=znver2 -static" ../../source -DENABLE_SHARED=OFF -DSTATIC_LINK_CRT=ON -DENABLE_CLI=ON
