@@ -23,14 +23,30 @@ pacman -S --needed base-devel git subversion mercurial nasm yasm cmake mingw-w64
 ln -s /mingw64/bin/windres /mingw64/bin/x86_64-w64-mingw32-windres
 ```
 
-With Zen 2 (Ryzen 3000 Series) optimization
+## Let's build
+### Clone Repo
 ```
 git clone https://github.com/fraunhoferhhi/vvenc
+```
+
+### Enter folder
+```
 cd vvenc
 mkdir build
 cd build
-cmake .. -G "MSYS Makefiles" -DCMAKE_BUILD_TYPE=RELEASE -DCMAKE_C_FLAGS_RELEASE="-O3 -DNDEBUG -static -mtune=znver2 -march=znver2" -DCMAKE_CXX_FLAGS_RELEASE="-O3 -DNDEBUG -static -mtune=znver2 -march=znver2"
-make
 ```
 
-Remove `-mtune=znver2 -march=znver2` to use Generic x86 CPU
+### Make with `x86-64-v4`
+```
+cmake .. -G "MSYS Makefiles" -DCMAKE_BUILD_TYPE=RELEASE -DCMAKE_C_FLAGS_RELEASE="-O3 -DNDEBUG -static -mtune=x86-64-v4 -march=x86-64-v4" -DCMAKE_CXX_FLAGS_RELEASE="-O3 -DNDEBUG -static -mtune=x86-64-v4 -march=x86-64-v4"
+```
+
+### Make with `znver2`
+```
+cmake .. -G "MSYS Makefiles" -DCMAKE_BUILD_TYPE=RELEASE -DCMAKE_C_FLAGS_RELEASE="-O3 -DNDEBUG -static -mtune=znver2 -march=znver2" -DCMAKE_CXX_FLAGS_RELEASE="-O3 -DNDEBUG -static -mtune=znver2 -march=znver2"
+```
+
+### Compile
+```
+make
+```
