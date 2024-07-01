@@ -38,7 +38,7 @@ cd build
 
 ### Make with `x86-64-v4`
 ```
-cmake .. -G "MSYS Makefiles" -DCMAKE_BUILD_TYPE=RELEASE -DCMAKE_C_FLAGS_RELEASE="-O3 -DNDEBUG -static -mtune=generic -march=x86-64-v4" -DCMAKE_CXX_FLAGS_RELEASE="-O3 -DNDEBUG -static -mtune=generic -march=x86-64-v4"
+cmake .. -G "MSYS Makefiles" -DCMAKE_BUILD_TYPE=RELEASE -DCMAKE_C_FLAGS_RELEASE="-O3 -DNDEBUG -static" -DCMAKE_CXX_FLAGS_RELEASE="-O3 -DNDEBUG -static"
 ```
 
 ### Make with `znver2`
