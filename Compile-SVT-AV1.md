@@ -1,15 +1,47 @@
-1. Clone
+# Using [MSYS2](https://www.msys2.org/)
+Download and Install with default
+
+## Update MSYS2
+Open any MSYS Terminal
+```
+pacman -Syu
+```
+
+## Update Package
+Open MINGW64 Terminal
+```
+pacman -Su
+```
+
+## Install Development
+```
+pacman -S --needed base-devel git subversion mercurial nasm yasm cmake mingw-w64-x86_64-toolchain mingw-w64-x86_64-cmake mingw-w64-x86_64-qt5 mingw-w64-cross-binutils mingw-w64-x86_64-ninja
+```
+
+### Small Fix
+```
+ln -s /mingw64/bin/windres /mingw64/bin/x86_64-w64-mingw32-windres
+```
+
+## Let's build
+### Clone Repo
 ```
 git clone https://gitlab.com/AOMediaCodec/SVT-AV1
 ```
-2. Install Visual Studio 2019 and Open `x64 Native Tools Command Prompt for VS 2019` from Start Menu > Visual Studio 2019
 
-3. Navigate SVT-AV1 folder and Run
+### Enter folder
 ```
-build.bat 2022
-msbuild svt-av1.sln /nologo /p:Configuration=Release
+cd SVT-AV1/Build
+mkdir msys2
+cd msys2
 ```
 
-4. Build file located `<project root>\Bin\Bin\Release\Release`
+### Make with `x86-64-v4`
+```
+cmake ../.. -G "MSYS Makefiles" -DCMAKE_BUILD_TYPE=RELEASE -DCMAKE_C_FLAGS_RELEASE="-O3 -DNDEBUG -static" -DCMAKE_CXX_FLAGS_RELEASE="-O3 -DNDEBUG -static" -DBUILD_SHARED_LIBS=OFF
+```
 
-5. Have Fun
+### Compile
+```
+make
+```
